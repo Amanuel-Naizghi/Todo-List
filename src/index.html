@@ -9,7 +9,7 @@
     <div class="container">
         <div class="content">
             <div class="menu-items">
-                <h3>My-Todo-List</h3>
+                <h3>Todo List</h3>
                 <div class="all-projects">
                     <input type="color" id="all" value="#A0937D">
                     <p class="all" name="all">All</p>
@@ -20,7 +20,7 @@
                 </div>
                 <div class="projects">
                     <h3>Projects</h3>
-                    <div class="add-icon-small"></div>
+                    <button class="add-icon-small" type="button">+ Add project</button>
                     <div class="project-list"></div>
                     <div class="reset-projects">
                         <button>Reset Projects</button>
@@ -38,19 +38,19 @@
                     <span>Status</span>
                 </div>
                 <div class="Todo-list"></div>
-                <div class="add-icon-large"></div>
+                <button class="add-icon-large" type="button">+ Add task</button>
             </div>
             <dialog id="my-dialog">
                 <form action="" method="post" onsubmit="return false" id="my-form">
-                    <legend>Add Projects</legend>
-                    <input type="text" id="project-name" name="project-name" placeholder="Project Name" required>
+                    <legend>Add project</legend>
+                    <input type="text" id="project-name" name="project-name" placeholder="Project name" aria-label="Project name" required>
                     <button type="submit" id="add-project">Add project</button>
                 </form>
             </dialog>
             <dialog id="my-dialog2">
                 <form action="" method="post" onsubmit="return false" id="my-form2">
-                    <legend>Add-Todo</legend>
-                    <input type="text" id="todo-name" name="todo-name" placeholder="Name of Todo" required>
+                    <legend>Add task</legend>
+                    <input type="text" id="todo-name" name="todo-name" placeholder="Task name" aria-label="Task name" required>
                     <div class="date">
                         <label for="todo-date">Date</label>
                         <input type="date" id="todo-date" name="todo-date">
@@ -84,8 +84,8 @@
             </dialog>
             <dialog id="my-dialog3">
                 <form action="" method="post" onsubmit="return false" id="my-form3">
-                    <legend>Edit-Todo</legend>
-                    <input type="text" id="todo-name-update" name="todo-name" placeholder="Name of Todo" required>
+                    <legend>Edit task</legend>
+                    <input type="text" id="todo-name-update" name="todo-name" placeholder="Task name" aria-label="Task name" required>
                     <div class="date">
                         <label for="todo-date-update">Date</label>
                         <input type="date" id="todo-date-update" name="todo-date">
@@ -119,5 +119,6 @@
             </dialog>
         </div>
     </div>
+    <footer>Built by Amanuel Tesfatsion & Inspired by The Odin Project</footer>
 </body>
 </html>
